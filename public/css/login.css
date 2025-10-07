@@ -1,0 +1,146 @@
+/* Reset dasar */
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f6fa;
+    color: #0A2B7E;
+    padding: 20px;
+}
+
+/* Container */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 94vh;
+}
+
+/* Auth Box */
+.auth-box {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 400px;
+    position: relative; /* Ensures the back arrow is positioned relative to this box */
+}
+
+/* Back Arrow inside Card */
+.back-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 24px;
+    color: #0A2B7E;
+    cursor: pointer;
+}
+
+.back-arrow a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.back-arrow a:hover {
+    color: #001F8C;
+}
+
+/* Logo */
+.auth-logo {
+    display: block;
+    margin: 0 auto 24px;
+    width: 110px;
+}
+
+/* Title */
+.auth-title {
+    text-align: center;
+    font-weight: 800;
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #0A2B7E;
+}
+
+/* Input fields */
+.auth-input {
+    width: 100%;
+    background: #F0F4FF;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    color: #0A2B7E;
+    transition: all 0.3s ease;
+}
+
+.auth-input:focus {
+    outline: none;
+    border-color: #0A2B7E;
+    background-color: #e8efff;
+}
+
+.auth-input::placeholder {
+    color: #7A89B8;
+}
+
+/* Submit Button */
+.auth-button {
+    width: 100%;
+    background-color: #0A2B7E;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    border-radius: 14px;
+    padding: 14px 0;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.auth-button:hover {
+    background-color: #001F8C;
+}
+
+/* Remember Me */
+.auth-remember {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.auth-remember input {
+    margin-right: 8px;
+}
+
+/* Error messages */
+.input-error {
+    color: #ff4d4f;
+    font-size: 14px;
+    margin-top: -10px;
+    margin-bottom: 12px;
+    text-align: left;
+    width: 100%;
+}
+
+/* Footer Links */
+.auth-footer {
+    text-align: center;
+}
+
+.auth-link {
+    color: #0A2B7E;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.auth-link:hover {
+    text-decoration: underline;
+}

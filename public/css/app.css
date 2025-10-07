@@ -1,0 +1,383 @@
+/* PAGE LAYOUT - SIDEBAR & CONTENT */
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+#wrapper {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#sidebar-wrapper {
+    width: 220px;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border-right: 1px solid #eee;
+}
+
+#page-content-wrapper {
+    flex-grow: 1;
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+/* SIDEBAR STYLING */
+.list-group-item {
+    font-weight: bold;
+    color: #001A72;
+}
+
+.list-group-item.active {
+    background-color: #e8eaf6;
+    border-color: transparent;
+    color: #001A72;
+}
+
+.sidebar-heading {
+    background-color: white;
+    border-bottom: 1px solid #eee;
+}
+
+/* FORM CARD STYLING */
+.form-card {
+    background-color: #ffffff;
+    border-radius: 0.75rem;
+    padding: 2rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e5e7eb;
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+    min-height: 300px;
+    overflow-y: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    #sidebar-wrapper {
+        display: none;
+    }
+
+    #page-content-wrapper {
+        padding: 1rem;
+    }
+
+    .form-card {
+        padding: 1.5rem;
+        margin: 0 1rem;
+    }
+}
+.search-filter-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* jarak antar elemen */
+    flex-wrap: wrap; /* biar tetap responsif kalau di layar kecil */
+}
+
+.search-input {
+    border-radius: 0.75rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid #dee2e6;
+    font-size: 0.95rem;
+    min-height: 38px;
+    width: 250px; /* atau gunakan flex-grow jika mau fleksibel */
+    box-sizing: border-box;
+}
+
+.filter-select {
+    background-color: #e3eafc; /* soft pastel blue */
+    color: #2c3e50; /* dark slate grey for readability */
+    border: none;
+    border-radius: 0.75rem;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+    min-height: 38px;
+    width: 160px;
+    box-sizing: border-box;
+}
+
+.filter-select option {
+    color: black;
+}
+
+.search-input:focus,
+.filter-select:focus {
+    box-shadow: 0 0 0 0.2rem rgba(13, 28, 140, 0.25);
+    border-color: #0d1c8c;
+    outline: none;
+}
+/* Wrapping tab di dalam card */
+.laundry-tab-card {
+    border-radius: 0.75rem;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+}
+
+/* Tab styling tetap sama, tapi hapus shadow dan border bulat */
+.laundry-tabs {
+    display: flex;
+    background-color: #f9fafb;
+}
+
+.laundry-tab {
+    flex: 1;
+    text-align: center;
+    padding: 12px 0;
+    text-decoration: none;
+    color: #001f5b;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+    border-bottom: 3px solid transparent;
+}
+
+.laundry-tab:hover {
+    background-color: #eef1f7;
+}
+
+.laundry-tab.active {
+    background-color: #ffffff;
+    color: #001f5b;
+    border-bottom: 3px solid #001f5b;
+}
+
+/* Tab Active dengan Warna Berdasarkan Status */
+.laundry-tab.tab-proses.active {
+    background-color: #ffffff;
+    color: #e74c3c;
+    border-bottom: 3px solid #e74c3c;
+}
+
+.laundry-tab.tab-selesai.active {
+    background-color: #ffffff;
+    color: #f1c40f;
+    border-bottom: 3px solid #f1c40f;
+}
+
+/* Tab Active - Antar jadi Biru */
+.laundry-tab.tab-antar.active {
+    background-color: #ffffff;
+    color: #3498db; /* biru lembut */
+    border-bottom: 3px solid #3498db;
+}
+
+/* Tab Active - Selesai Diantar jadi Hijau Cerah */
+.laundry-tab.tab-selesai-diantar.active {
+    background-color: #ffffff;
+    color: #27ae60; /* hijau cerah */
+    border-bottom: 3px solid #27ae60;
+}
+.laundry-tab:hover {
+    background-color: #eef6fb; /* biru sangat muda */
+    color: #005fa3;
+}
+/* Tab ANTAR aktif - biru termasuk icon */
+.laundry-tab.tab-antar.active,
+.laundry-tab.tab-antar.active i {
+    color: #3498db; /* biru lembut */
+    border-bottom: 3px solid #3498db;
+}
+
+/* Tab SELESAI DIANTAR aktif - hijau termasuk icon */
+.laundry-tab.tab-selesai-diantar.active,
+.laundry-tab.tab-selesai-diantar.active i {
+    color: #27ae60; /* hijau cerah */
+    border-bottom: 3px solid #27ae60;
+}
+
+.title {
+    font-weight: bold;
+    color: #1b1b1b;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.total-pemasukan {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Form pencarian */
+.search-sort-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-input {
+    padding: 10px 14px;
+    width: 250px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Tabel & Box */
+.table-container {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.table-title {
+    background-color: #d2d6e0;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 14px 18px;
+    font-size: 14px;
+}
+
+.table thead {
+    background-color: #f0f0f0;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Badge Status */
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+}
+
+.payment-lunas {
+    background-color: #2e7d32;
+}
+
+.payment-belum {
+    background-color: #c0392b;
+}
+
+/* Tombol Aksi */
+.custom-btn {
+    border: none;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-weight: bold;
+}
+
+.btn-success.custom-btn {
+    background-color: #27ae60;
+    color: #fff;
+}
+
+.btn-warning.custom-btn {
+    background-color: #f39c12;
+    color: #fff;
+}
+.detail-btn {
+    background-color: #2d3436;
+    color: #fff;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.detail-btn:hover {
+    background-color: #636e72;
+}
+.badge {
+    padding: 5px 10px;
+    font-size: 0.85rem;
+    border-radius: 5px;
+}
+/* Warna latar baris diskon */
+.row-diskon {
+    background-color: #e7f9ed;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Badge Diskon */
+.badge-diskon {
+    background-color: #28a745;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+}
+
+/* Judul tabel */
+.table-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.sidebar-menu .list-group-item {
+    border: none;
+    border-radius: 0;
+    padding: 12px 20px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #2d3436;
+    display: flex;
+    align-items: center;
+    transition: all 0.2s ease-in-out;
+}
+
+.sidebar-menu .list-group-item:hover {
+    background-color: #f1f4f9;
+    color: #0d47a1;
+}
+
+.sidebar-menu .list-group-item.active {
+    background-color: #e3ecfa;
+    color: #0d47a1;
+    font-weight: 600;
+    border-left: 4px solid #0d47a1;
+}
+.text-yellow-soft {
+    color: #f1c40f; /* kuning lemon pastel */
+}
+.text-green-bright {
+    color: #2ecc71;
+}
+.text-red-soft {
+    color: #ff6b6b;
+}
+.text-blue-soft {
+    color: #3498db !important; /* biru lembut */
+}
+.bg-red-soft {
+    background-color: #ff6b6b !important;
+    border: 1px solid #ffc6c6;
+}
+.bg-blue-soft {
+    background-color: #3498db !important;
+    border: 1px solid #ffc6c6;
+}
+.bg-yellow-soft {
+    background-color: #f1c40f !important;
+    border: 1px solid #ffc6c6;
+}
+.bg-green-soft {
+    background-color: #2ecc71 !important;
+    border: 1px solid #ffc6c6;
+}
+

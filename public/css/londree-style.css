@@ -1,0 +1,62 @@
+/* public/css/londree-style.css */
+
+.card.laundry-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background-color: #ffffff;
+}
+
+.card.laundry-card .service-type {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.card.laundry-card .price {
+    color: #14803d;
+    font-weight: bold;
+}
+
+.card.laundry-card .customer-info p {
+    margin: 4px 0;
+}
+
+.card.laundry-card .status-icons {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 10px;
+    color: #4a4a4a;
+    font-size: 0.9rem;
+}
+
+.card.laundry-card .status-icons i {
+    margin-right: 4px;
+}
+
+.card.laundry-card .action-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card.laundry-card .action-buttons .btn-outline-secondary {
+    font-size: 0.9rem;
+}
+
+.card.laundry-card .icon-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.card.laundry-card .icon-buttons i {
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.card.laundry-card img {
+    width: 80px;
+    height: auto;
+}
